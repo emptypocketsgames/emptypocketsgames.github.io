@@ -10,14 +10,23 @@
     const one = selector => document.querySelector(selector);
     const many = selector => [...document.querySelectorAll(selector)];
     if (lang === 'en') {
+      many('[data-en-href]').forEach(link => link.href = link.dataset.enHref);
       many('[data-alt]').forEach(image => image.alt = image.dataset.alt);
       many('[data-label]').forEach(item => item.setAttribute('aria-label', item.dataset.label));
     }
     one('[hreflang="' + lang + '"]').setAttribute('aria-current', 'true');
-    many('a[href$=".html"], a[href*=".html#"]').forEach(link => {
+    const pagePath = path => location.protocol === 'file:' && path.endsWith('/') ? path + 'index.html' : path;
+    // Preserve the old gallery deep link after moving the game off the home page.
+    if (one('.studio') && location.hash === '#screens') {
+      location.replace(pagePath('skybrik/') + '?lang=' + lang + '#screens');
+      return;
+    }
+    many('a[href]').forEach(link => {
       const [path, fragment] = link.getAttribute('href').split('#');
-      link.setAttribute('href', path === 'skybrik.html' ? path + '#' + lang :
-        path + '?lang=' + lang + (fragment ? '#' + fragment : ''));
+      if (!path || /^(?:[a-z]+:|\/\/)/i.test(path) || !/(?:\.html|\/)$/.test(path)) return;
+      const privacy = /(?:^|\/)skybrik\.html$/.test(path);
+      link.setAttribute('href', privacy ? path + '#' + lang :
+        pagePath(path) + '?lang=' + lang + (fragment ? '#' + fragment : ''));
     });
     many('.langs a').forEach(link => {
       link.addEventListener('click', event => {

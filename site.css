@@ -156,3 +156,6 @@ figure{flex-basis:64%}
 @media(max-width:370px){.bar .brand{max-width:124px;line-height:1.02}.bar nav{gap:.48rem}.bar .brand img{width:30px}.bottomline.small nav{font-size:.84rem}.inner h1{font-size:2rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
+
+.brand img{border-radius:0;box-shadow:none}
+.bottom nav{justify-content:center;flex-wrap:wrap;row-gap:.7rem}
