@@ -5,16 +5,57 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 
-<title data-en="SkyBrik Support · Empty Pockets Games">SkyBrik Support · Empty Pockets Games</title>
-<meta name="description" content="Hilfe und Kontakt für SkyBrik auf iOS und Android. SkyBrik support and frequently asked questions.">
-<meta name="theme-color" content="#1269ad">
-<meta property="og:title" content="SkyBrik · Empty Pockets Games">
-<meta property="og:description" content="Hilfe und Kontakt für SkyBrik auf iOS und Android. SkyBrik support and frequently asked questions.">
-<meta property="og:image" content="https://emptypocketsgames.github.io/media/icon.png">
-<link rel="icon" href="media/icon.png">
-<link rel="apple-touch-icon" href="media/icon.png">
+<title data-en="Empty Pockets Games Support">Empty Pockets Games Support</title>
+<meta name="description" content="Hilfe und Kontakt für SkyBrik, Baba Jumper und Prehistoric Worm Worlds. Get help with our games on iOS and Android.">
+<meta name="theme-color" content="#102943">
+<link rel="canonical" href="https://emptypocketsgames.github.io/support.html">
+<meta property="og:title" content="Empty Pockets Games Support">
+<meta property="og:description" content="Hilfe und Kontakt · Help and contact · SkyBrik, Baba Jumper &amp; Prehistoric Worm Worlds">
+<meta property="og:image" content="https://emptypocketsgames.github.io/media/studio.png">
+<link rel="icon" href="media/studio.png">
 <link rel="preload" href="media/Nunito-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="site.css">
+<style>
+.help .mast{background:#102943}
+.help .inner{max-width:880px;padding-top:clamp(2rem,4vw,3.8rem)}
+.help h1{font-size:clamp(2rem,4.6vw,3.45rem)}
+.pick-heading{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin:1.75rem 0 .85rem}
+.pick-heading h2{margin:0;font-size:1.25rem}
+.pick-heading button{font:800 .95rem/1.3 var(--face);color:#075e9b;padding:.72rem .9rem;border-radius:22px;background:#e1effc}
+.pick-heading button[aria-pressed=true]{color:white;background:#105d9e}
+.game-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.game-picker button{display:flex;flex-direction:column;align-items:stretch;position:relative;overflow:hidden;border-radius:18px;background:white;box-shadow:0 3px #dce8f3,0 6px 16px #163b6410;font:800 1.07rem/1.2 var(--face);letter-spacing:-.02em}
+.game-picker .art{display:grid;grid-template-columns:minmax(0,1fr);place-items:center;aspect-ratio:2.048;overflow:hidden;background:linear-gradient(140deg,#154184,#2396d4)}
+.game-picker img{width:100%}
+.game-picker .sky img{width:89%}
+.game-picker .name{display:grid;place-items:center;flex:1;padding:.9rem .5rem;text-wrap:balance}
+.game-picker button:hover{background:#eef7ff}
+.game-picker button:active{transform:translateY(2px)}
+.game-picker button[aria-pressed=true]{background:#105d9e;color:white;box-shadow:0 0 0 3px #105d9e,0 5px #083559}
+.game-picker button[aria-pressed=true]:after{content:"✓";position:absolute;top:.5rem;right:.5rem;background:#ffda50;color:#102943;border-radius:50%;width:1.65rem;line-height:1.65rem}
+.help .contact{margin-top:1.55rem}
+.help .contact p{max-width:76ch}
+.help .contact h2{font-size:1.3rem}
+.help .contact a{display:inline-flex;align-items:center;gap:.5rem;max-width:100%;padding:.4rem 0;min-height:44px}
+.help .contact svg{flex:none;width:1.3rem}
+.help .contact a span{min-width:0}
+.faq-group{margin:1.6rem 0 2.4rem}
+.faq-group h3{font-size:1.25rem;color:#105d9e}
+@media(max-width:700px){
+ .game-picker{grid-template-columns:1fr;gap:.75rem}
+ .game-picker button{display:grid;grid-template-columns:clamp(82px,24vw,136px) minmax(0,1fr);align-items:center;text-align:left;border-radius:13px;font-size:1rem}
+ .game-picker .name{display:block;padding:.6rem .8rem}
+ .game-picker .art{height:100%;width:100%;aspect-ratio:auto;min-height:48px}
+ .game-picker .art:not(.sky) img{height:100%;object-fit:cover}
+ .game-picker button[aria-pressed=true]:after{top:50%;transform:translateY(-50%);text-align:center}
+ .game-picker button[aria-pressed=true] .name{padding-right:2.25rem}
+ .pick-heading{margin-top:1.25rem}
+ .pick-heading h2{font-size:1.08rem}
+ .pick-heading button{font-size:.875rem;flex:none}
+ .help .contact a{font-size:.92rem}
+ .help .contact svg{display:none}
+}
+</style>
 <script src="site.js"></script>
 </head>
 <body class="help">
@@ -24,7 +65,7 @@
   <a class="brand" href="./"><img src="media/studio.png" width="42" height="42" alt="">Empty Pockets Games</a>
   <nav aria-label="Menü / Menu">
    <a href="./">Home</a>
-   <a href="skybrik/">SkyBrik</a>
+   <a href="./#games"><span lang="de">Spiele</span><span lang="en">Games</span></a>
    <a aria-current="page" href="support.html">Support</a>
    <div class="langs"><a hreflang="de" href="?lang=de" title="Deutsch">DE</a><a hreflang="en" href="?lang=en" title="English">EN</a></div>
   </nav>
@@ -32,14 +73,39 @@
 </header>
 <main id="content">
 <article class="inner wrap">
- <h1>SkyBrik Support</h1>
- <p><span lang="de">Du brauchst Hilfe mit deinem Turm, deinem Spielstand oder einem Kauf?</span><span lang="en">Need a hand with your tower, your progress or a purchase?</span></p>
- <div class="contact">
-  <h2><span lang="de">Schreib uns</span><span lang="en">Get in touch</span></h2>
-  <p><span lang="de">Sag uns, welches Gerät und welche Spielversion du verwendest und was passiert ist. Bitte schick keine Passwörter oder Zahlungsdaten.</span><span lang="en">Tell us your device, game version and what happened. Please leave out passwords and payment details.</span></p>
-  <a href="mailto:games.empty.pockets@gmail.com?subject=SkyBrik%20Support">games.empty.pockets@gmail.com</a>
+ <h1>Empty Pockets Games Support</h1>
+ <p id="pick-hint" hidden><span lang="de">Zu jedem Spiel findest du hier Antworten auf häufige Fragen. Wenn du uns schreibst, steht das gewählte Spiel schon im Betreff.</span><span lang="en">Find answers to common questions about each game. If you email us, we’ll include your selected game in the subject line.</span></p>
+ <div id="picker" hidden role="group" aria-labelledby="pick-title">
+  <div class="pick-heading">
+   <h2 id="pick-title"><span lang="de">Wähle dein Spiel</span><span lang="en">Choose your game</span></h2>
+   <button type="button" data-game="all" aria-pressed="true"><span lang="de">Alle Spiele</span><span lang="en">All games</span></button>
+  </div>
+  <div class="game-picker">
+   <button type="button" data-game="skybrik" aria-pressed="false">
+    <span class="art sky"><img src="media/skybrik.webp" width="1352" height="338" alt=""></span>
+    <span class="name">SkyBrik</span>
+   </button>
+   <button type="button" data-game="baba-jumper" aria-pressed="false">
+    <span class="art"><img src="media/baba-jumper.png" width="1024" height="500" alt=""></span>
+    <span class="name">Baba Jumper</span>
+   </button>
+   <button type="button" data-game="prehistoric-worm-worlds" aria-pressed="false">
+    <span class="art"><img src="media/prehistoric-worm-worlds.png" width="1024" height="500" alt=""></span>
+    <span class="name">Prehistoric Worm Worlds</span>
+   </button>
+  </div>
  </div>
+ <section class="contact" aria-labelledby="contact-title">
+  <h2 id="contact-title" aria-live="polite" aria-atomic="true"><span lang="de">Schreib uns</span><span lang="en">Get in touch</span><span id="topic"></span></h2>
+  <p><span lang="de">Was ist passiert? Nenne uns bitte dein Gerät und die Spielversion. Schick uns keine Passwörter oder Zahlungsdaten.</span><span lang="en">What happened? Tell us your device model and game version. Please leave out passwords and payment details.</span></p>
+  <a id="email" href="mailto:games.empty.pockets@gmail.com?subject=Empty%20Pockets%20Games%20Support">
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
+   <span>games.empty.pockets@gmail.com</span>
+  </a>
+ </section>
  <h2><span lang="de">Häufige Fragen</span><span lang="en">Frequently asked questions</span></h2>
+ <section class="faq-group" data-topic="skybrik" aria-labelledby="faq-skybrik">
+ <h3 id="faq-skybrik">SkyBrik</h3>
  <details><summary><span lang="de">Wie lande ich einen Perfect Hit?</span><span lang="en">How do I land a Perfect Hit?</span></summary><p><span lang="de">Tippe, wenn der bewegte Block genau über der letzten Etage liegt. Beim nächsten Block wechselt die Richtung. Jeder Perfect Hit gibt doppelte Punkte. Nach zehn Treffern in Folge leuchtet der Turm in Regenbogenfarben.</span><span lang="en">Tap when the moving block lines up with the floor below. The next block moves in the other direction. Each Perfect Hit doubles the points for that floor. Get ten in a row for a rainbow streak.</span></p></details>
  <details><summary><span lang="de">Wie schalte ich neue Welten frei?</span><span lang="en">How do I unlock new worlds?</span></summary><p><span lang="de">Öffne die Weltenübersicht im Hauptmenü. Dort siehst du, wie viele Scraps du für eine Welt brauchst. Bei versteckten Welten zeigt der Fortschrittsbalken, welche Herausforderung noch offen ist.</span><span lang="en">Open the world gallery from the main menu to see how many Scraps each world costs. For hidden worlds, the progress bar shows how far you are from completing the challenge.</span></p></details>
  <details><summary><span lang="de">Was ist bei Premium dabei?</span><span lang="en">What does Premium include?</span></summary><p><span lang="de">Mit dem einmaligen Kauf bekommst du alle kaufbaren Welten, auch die, die später dazukommen. Es gibt kein Abo. Welten mit Herausforderungen erspielst du weiterhin selbst.</span><span lang="en">One purchase unlocks all paid worlds, including future ones. There is no subscription. You still earn challenge worlds by playing.</span></p></details>
@@ -48,6 +114,31 @@
  <details><summary><span lang="de">Was hilft bei Ruckeln oder hohem Akkuverbrauch?</span><span lang="en">What if the game stutters or drains my battery?</span></summary><p><span lang="de">Öffne „Profil → Einstellungen“. Der Performance-Modus reduziert Details in der Umgebung. Der Akkusparmodus begrenzt das Spiel auf 30 Bilder pro Sekunde.</span><span lang="en">Open “Profile → Settings”. Performance Mode reduces scenery detail. Battery Saver limits gameplay to 30 frames per second.</span></p></details>
  <details><summary><span lang="de">Wo ändere ich meine Datenschutzauswahl?</span><span lang="en">How do I change my privacy choices?</span></summary><p><span lang="de">Unter „Profil → Einstellungen“ kannst du Spielanalyse und Absturzberichte einzeln ein- oder ausschalten. Wenn „Werbe-Datenschutz“ angezeigt wird, kannst du dort deine Werbeauswahl anpassen. Für Auskunft oder Löschung schreib uns per E-Mail.</span><span lang="en">In “Profile → Settings”, you can switch game analytics and crash reports on or off separately. When “Ad privacy” is available, use it to update your advertising choices. Email us to request access or deletion.</span></p></details>
  <p><a href="skybrik.html"><span lang="de">Datenschutzerklärung</span><span lang="en">Privacy Policy</span></a></p>
+ </section>
+ <section class="faq-group" data-topic="baba-jumper" aria-labelledby="faq-baba">
+ <h3 id="faq-baba">Baba Jumper</h3>
+ <details><summary><span lang="de">Wie springe ich sicher von Plattform zu Plattform?</span><span lang="en">How do I land on the next platform?</span></summary>
+  <p><span lang="de">Schau vor dem Tippen, wo auf der nächsten Plattform Platz ist. Übe zuerst, in der Mitte der freien Fläche zu landen. So bleibt mehr Abstand zu den Fallen.</span><span lang="en">Before you tap, look for a clear spot on the next platform. Aim for the middle of that space to give yourself room on either side of the traps.</span></p>
+ </details>
+ <details><summary><span lang="de">Wo kann ich in Ruhe üben?</span><span lang="en">How can I practise at a slower pace?</span></summary>
+  <p><span lang="de">Wähle einen ruhigeren Spielmodus und konzentriere dich erst auf den Zeitpunkt deiner Sprünge. Wenn du sicher landest, probier einen schnelleren Modus aus.</span><span lang="en">Choose a more relaxed game mode and focus on timing each jump. Once you can land consistently, try a faster mode.</span></p>
+ </details>
+ <details><summary><span lang="de">Ein Ball oder eine Welt fehlt. Was braucht ihr von mir?</span><span lang="en">A ball or world is missing. What information do you need?</span></summary>
+  <p><span lang="de">Schreib uns, welcher Ball oder welche Welt fehlt und wann du das letzte Mal damit gespielt hast. Falls es nach einem Update oder Gerätewechsel passiert ist, erwähne das bitte.</span><span lang="en">Tell us which ball or world is missing and when you last played with it. Let us know if this happened after an update or a change of device.</span></p>
+ </details>
+ </section>
+ <section class="faq-group" data-topic="prehistoric-worm-worlds" aria-labelledby="faq-worm">
+ <h3 id="faq-worm">Prehistoric Worm Worlds</h3>
+ <details><summary><span lang="de">Wozu brauche ich Karten?</span><span lang="en">What are cards for?</span></summary>
+  <p><span lang="de">Mit den Karten in deinem Deck passt du die Fähigkeiten deines Wurms an. Tausche zum Testen eine Karte aus und spiele dieselbe Zone noch einmal. So siehst du, was sich verändert.</span><span lang="en">The cards in your deck shape your worm’s abilities. Try swapping one card and replaying the same zone to see what changes.</span></p>
+ </details>
+ <details><summary><span lang="de">Kann ich auch ohne Internet spielen?</span><span lang="en">Can I play offline?</span></summary>
+  <p><span lang="de">Ja, du kannst Prehistoric Worm Worlds auch ohne Internetverbindung spielen.</span><span lang="en">Yes, you can play Prehistoric Worm Worlds without an internet connection.</span></p>
+ </details>
+ <details><summary><span lang="de">Mein Wurm steckt fest. Wie melde ich das?</span><span lang="en">My worm is stuck. How do I report it?</span></summary>
+  <p><span lang="de">Nenne uns die Zone und beschreibe, was direkt davor passiert ist. Ein Screenshot der Stelle und die Namen der Karten in deinem Deck helfen uns, das Problem nachzuspielen.</span><span lang="en">Tell us which zone you were in and what happened just before you got stuck. A screenshot of the spot and the names of the cards in your deck can help us reproduce the issue.</span></p>
+ </details>
+ </section>
 </article>
 </main>
 <footer class="bottom">
@@ -63,11 +154,41 @@
    <span>© 2026 Empty Pockets Games</span>
    <nav aria-label="Weitere Links / More links">
    <a aria-current="page" href="support.html">Support</a>
-   <a href="skybrik.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a>
+   <a href="skybrik.html"><span lang="de">SkyBrik-Datenschutz</span><span lang="en">SkyBrik privacy</span></a>
    <a href="impressum.html"><span lang="de">Impressum</span><span lang="en">Legal notice</span></a>
    </nav>
   </div>
  </div>
 </footer>
+<script>
+(() => {
+  const picker = document.getElementById('picker');
+  const buttons = picker.querySelectorAll('button[data-game]');
+  const groups = [...document.querySelectorAll('[data-topic]')];
+  const email = document.getElementById('email');
+  const recipient = email.getAttribute('href').split('?')[0];
+
+  function showGame() {
+    const group = groups.find(item => item.dataset.topic === location.hash.slice(1));
+    const key = group ? group.dataset.topic : 'all';
+    const name = group ? group.querySelector('h3').textContent : '';
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.game === key)));
+    groups.forEach(item => { item.hidden = Boolean(group && item !== group); });
+    document.getElementById('topic').textContent = name ? ' · ' + name : '';
+    email.href = recipient + '?subject=' + encodeURIComponent((name || 'Empty Pockets Games') + ' Support');
+    document.querySelectorAll('.langs a').forEach(link => {
+      link.href = '?lang=' + link.hreflang + location.hash;
+    });
+  }
+
+  buttons.forEach(button => button.addEventListener('click', () => {
+    location.hash = button.dataset.game;
+  }));
+  window.addEventListener('hashchange', showGame);
+  showGame();
+  document.getElementById('pick-hint').hidden = false;
+  picker.hidden = false;
+})();
+</script>
 </body>
 </html>
