@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-labelledby="title">
+<title id="title">Empty Pockets Games — 05-White</title>
+<g fill="#FFFFFF">
+ <path d="M97 380Q97 311 165 300L292 279Q256 307 169 335C150 341 155 363 174 363H489Q543 363 543 417V431H462a44 44 0 0 0 0 88H543V533Q543 590 486 590H158Q97 590 97 529Z"/>
+ <path d="M209 167C238 217 344 180 344 234C344 269 289 302 222 334H520V302Q520 239 457 249L384 260C420 150 247 211 209 167Z"/>
+ <circle cx="462" cy="475" r="23"/>
+</g>
+<g transform="translate(180 114) rotate(-35) scale(1.11)" fill="#FFFFFF">
+  <path d="M0 0C-8-56-70-50-61-16C-55 6-20 8 0 0ZM0 0C8-56 70-50 61-16C55 6 20 8 0 0Z"/>
+  <ellipse cx="0" cy="10" rx="17" ry="25"/>
+</g>
+</svg>

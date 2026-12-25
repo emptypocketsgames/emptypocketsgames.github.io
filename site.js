@@ -85,7 +85,7 @@
       const link = pictures[active];
       large.replaceChildren(link.firstElementChild.cloneNode(true));
       one('.count').textContent = (active + 1) + ' / ' + pictures.length;
-      one('.caption').textContent = link.nextElementSibling.querySelector('strong').textContent;
+      one('.caption').textContent = link.nextElementSibling.querySelector('strong [lang="' + lang + '"]').textContent;
     }
     pictures.forEach((link, index) => link.addEventListener('click', event => {
       event.preventDefault();

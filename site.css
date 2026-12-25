@@ -22,7 +22,7 @@ h2{font-size:clamp(1.7rem,2.7vw,2.35rem)}
 .bar{min-height:88px;gap:14px}
 .brand,nav a,.watch,.social a{text-decoration:none}
 .brand{font-size:1.26rem;gap:.68rem;letter-spacing:-.04em}
-.brand img{border-radius:24%;box-shadow:0 3px 0 #092c5452,0 6px 12px #112c4920}
+.brand img{flex:none}
 .bar nav{gap:clamp(18px,2.85vw,48px)}
 .bar nav>a,.bottom a{position:relative}
 .bar nav>a{padding:.75rem 0}
@@ -116,7 +116,7 @@ mark{padding:.06rem .2rem;background:#fff0bd;color:#754213}
 @media(min-width:1650px){.hero .city{max-width:1760px;margin:auto;mask-image:linear-gradient(90deg,transparent,#000 10% 91%,transparent)}.hero{background:linear-gradient(#135b98,#2174b7)}}
 @media(max-width:1000px){figure{flex-basis:calc((100% - var(--gap) * 2)/3)}.pitch{width:51%}.scene,.city:before{left:76%}.city:after{background:linear-gradient(180deg,#06407bb3,transparent 33%),linear-gradient(95deg,#145ca0 5%,#1a6eb3f7 38%,#2477b997 53%,transparent 66%)}}
 @media(max-width:780px){
-.bar nav{gap:14px}.bar nav>a:nth-child(2){display:none}
+.bar nav{gap:14px}.bar nav>a:nth-child(2):not(:last-of-type){display:none}
 .bar{min-height:74px}.brand{font-size:1.08rem}
 .brand img{width:36px}
 .hero>.wrap{min-height:540px}.pitch{width:52%}.pitch h2{font-size:1.65rem}
@@ -157,5 +157,4 @@ figure{flex-basis:64%}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 
-.brand img{border-radius:0;box-shadow:none}
 .bottom nav{justify-content:center;flex-wrap:wrap;row-gap:.7rem}
